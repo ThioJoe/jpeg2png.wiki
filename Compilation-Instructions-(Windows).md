@@ -3,7 +3,7 @@
 ## Prerequisites
 
 1. Install MSYS2 from https://www.msys2.org/
-   - It will install various different terminals for compiling in different modes
+   - It will install various different terminals for compiling in different modes. If you want you can read more about them [here](https://www.msys2.org/docs/environments/).
    - After installation, MSYS2 might open a "UCRT64" terminal by default - close this and open "MSYS2 MSYS" from the Start menu instead
 
 2. Initial Setup (run in MSYS2 MSYS terminal - NOT UCRT64 or CLANG64):
